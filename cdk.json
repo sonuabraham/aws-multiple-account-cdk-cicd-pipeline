@@ -1,0 +1,9 @@
+{
+  "app": "npx ts-node --prefer-ts-exts cdk/bin/pipeline.ts",
+  "context": {
+    "@aws-cdk/aws-apigateway:usagePlanKeyOrderInsensitiveId": false,
+    "@aws-cdk/aws-ecs-patterns:removeDefaultDesiredCount": false,
+    "@aws-cdk/aws-rds:lowercaseDbIdentifier": false,
+    "@aws-cdk/aws-lambda:recognizeVersionProps": false
+  }
+}
