@@ -49,12 +49,12 @@ export class CdkPipelineStack extends Stack {
     const githubRepo =
       process.env.GITHUB_REPO || "aws-multiple-account-cdk-cicd-pipeline";
     const githubBranch = process.env.GITHUB_BRANCH || "main";
-    const devAccountId = process.env.DEV_ACCOUNT_ID || "391970746680";
-    const stgAccountId = process.env.STG_ACCOUNT_ID || "391970746680";
-    const prdAccountId = process.env.PRD_ACCOUNT_ID || "391970746680";
-    const primaryRegion = /* process.env.PRIMARY_REGION || */ "ap-southeast-2";
+    const devAccountId = process.env.DEV_ACCOUNT_ID || "104612892635";
+    const stgAccountId = process.env.STG_ACCOUNT_ID || "104612892635";
+    const prdAccountId = process.env.PRD_ACCOUNT_ID || "104612892635";
+    const primaryRegion = /* process.env.PRIMARY_REGION || */ "us-east-1";
     const secondaryRegion =
-      /* process.env.SECONDARY_REGION || */ "ap-southeast-2";
+      /* process.env.SECONDARY_REGION || */ "us-east-1";
 
     const pipeline = new CodePipeline(this, "CDKPipeline", {
       crossAccountKeys: true,

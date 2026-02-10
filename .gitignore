@@ -1,0 +1,16 @@
+*.js
+!jest.config.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+build/
+.env
+api/node_modules
+
+
+cdk.context.json
+.DS_Store
+__*
